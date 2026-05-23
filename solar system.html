@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+    <head>
+<title>solar system</title>
+<style>
+    .alert{
+        color: aqua;
+        background: green;
+        padding: 5px;
+    </style>
+    </head>
+    <body>
+        <h1 id="heading">wellcome to solar system</h1>
+        <p>Our solar system consists of the Sun and the objects gravitationally bound to it: eight planets, dwarf planets, moons,
+            <p>
+            asteroids, and comets. Formed about 4.5 billion years ago, it resides in the Milky Way galaxy's Orion Arm. The Sun holds
+            over 99% of the system's mass.
+<script>
+    /* first step:- do this step first*/ 
+    let div = document.createElement('div');
+    div.id = "paragraph";
+    div.className = "alert";
+    div.innerHTML = <p>congratulations! you have created a div. </p>
+    document.body.append(div);
+
+    /* second step:- do this after completing second step*/ 
+    let heading = document.getElementById("heading");
+    heading.innerHTML = '&#128512;'
+
+    /* third step:- do this after competing second step*/  
+     document.querySelector('header p').innerHTML = "<strong>Good job!</strong>";
+    </script>
+    </body>
